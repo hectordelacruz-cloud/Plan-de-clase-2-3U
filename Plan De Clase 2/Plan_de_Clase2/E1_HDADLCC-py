@@ -1,0 +1,28 @@
+# Importamos la libreria
+import pyfiglet
+# Creamos una variable titulo que almacene lo que vamos a mostrar en pantalla 
+Titulo = pyfiglet.figlet_format("Hector")
+from colorama import init, Fore, Back, Style
+init()
+print(Fore.LIGHTMAGENTA_EX + Titulo + Style.RESET_ALL)
+print(Fore.LIGHTWHITE_EX)
+
+# Se crea clase llamada Carro
+class Carro:
+
+    # Se ejecuta automaticamente al crear un objeto
+    def __init__(self, Marca, Modelo):
+
+
+        # y se guarda el valor recibido en el parametro marca
+        self.Marca = Marca
+
+
+        # y se guarda el valor recibido en el parametro mdodelo
+        self.Modelo = Modelo
+
+# Se crea un objeto llamado mi_carro 
+# La marca será toyota y el modelo será Corolla 
+Mi_Carro = Carro("Toyota", "Corolla")
+
+print(Mi_Carro.Marca) # Resultado: Toyota
